@@ -25,3 +25,4 @@ RUN docker-php-ext-install \
 COPY --from=composer:latest /usr/bin/composer /usr/bin/composer
 
 WORKDIR /var/www
+ENV TMPDIR=/var/www/storage/tmp
